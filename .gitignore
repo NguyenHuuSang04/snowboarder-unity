@@ -1,0 +1,37 @@
+# --- Unity Default ---
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]serSettings/
+
+# --- Memory Captures ---
+/[Mm]emoryCaptures/
+
+# --- Asset Store Packages ---
+# Thường không push các package tải từ store để nhẹ repo, nhưng nếu bạn muốn giữ thì comment dòng dưới
+/[Aa]ssets/AssetStoreTools*
+
+# --- IDE Specific (Visual Studio / VS Code) ---
+.vscode/
+.vs/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.db
+
+# --- OS Specific ---
+.DS_Store
+Thumbs.db
